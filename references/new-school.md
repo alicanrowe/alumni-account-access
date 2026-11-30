@@ -52,4 +52,4 @@ Source: Alumni email FAQ, https://services.newschool.edu/TDClient/32/Portal/KB/A
 
 ## How IT Central verifies alumni remotely (seen 2026-11)
 
-About 40 minutes after the ticket is opened, an agent asks for: full name, personal email, phone, New School college, degree, graduation year, and dorm (if any). Reply to that ticket email itself, not with a new message, so the reply attaches to the same ticket. No in-person visit was required.
+About 40 minutes after the ticket is opened, an agent asks for: full name, personal email, phone, New School college, degree, graduation year, and dorm (if any). Reply to that ticket email itself, not with a new message, so the reply attaches to the same ticket. No in-person visit was required. After verification, IT sends a 6-digit authorization code. The graduate uses it at https://iam.newschool.edu/claim/initial to re-claim the account and set a new password, following the New School Account Setup Guide (KB article 27). This took 5 days end to end in Nov 2026. The Registrar won't send a CeDiploma to a personal address and passes the request to IT instead.
